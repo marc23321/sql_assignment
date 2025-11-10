@@ -11,7 +11,8 @@ VALUES
     ('Desk Chair', 'Furniture', 120.00), 
     ('Keyboard', 'Electronics', 45.99), 
     ('Monitor', 'Electronics', 88.56), 
-    ('Laptop', 'Electronics', 205.63);
+    ('Laptop', 'Electronics', 205.63),
+    ('Notebooks', 'Stationary', 15.83);
 
 CREATE TABLE Sales( 
     product_id INT PRIMARY KEY, 
@@ -59,7 +60,7 @@ SELECT COUNT(*)
 FROM Products;
 
 SELECT SUM(total_price) AS total_sales 
-FROM Sales
+FROM Sales;
 
 SELECT * 
 FROM Products;
